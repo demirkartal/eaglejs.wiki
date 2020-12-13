@@ -1,1 +1,1 @@
-Test page
+Hello, world! :)
